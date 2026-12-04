@@ -25,4 +25,4 @@ UiPath Certified Automation Developer Professional
 
 ### Contact
 
-alejocorrea17@gmail.com
+[LinkedIn](https://www.linkedin.com/in/alejandrocorrea17/) · alejocorrea17@gmail.com
