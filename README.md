@@ -9,7 +9,7 @@ Now focused on agentic automation: combining UiPath robots and agents with LLMs,
 | Project | What it shows |
 |---|---|
 | [bot-exception-triage](https://github.com/alejandrocorrea17/bot-exception-triage) | REST API that stores RPA robot exceptions and classifies them, with a rule-based baseline to benchmark against a local LLM. FastAPI, PostgreSQL, Docker, Ollama |
-| [conciliacion-pagos](https://github.com/alejandrocorrea17/conciliacion-pagos) | UiPath process that reconciles bank statement payments against ticket records, built with feature branches, pull requests and business vs system exception handling |
+| [payment-reconciliation](https://github.com/alejandrocorrea17/payment-reconciliation) | UiPath process that reconciles bank statement payments against ticket records, built with feature branches, pull requests and business vs system exception handling |
 
 ### Experience highlights
 
